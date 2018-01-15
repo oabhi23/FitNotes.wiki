@@ -1,0 +1,1 @@
+Welcome to the FitNotes wiki! This application tracks days 1 through 4 of the PHUL (Power Hypertrophy Upper Lower) workout. With the use of SQLite databases, a user will be able to store, view, delete, and edit his or her weight and lift data. This application tracks the following lifts: bench press, squat, deadlift, and overhead press. 
